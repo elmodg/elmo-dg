@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Elmo DG ∞ — Gráfica Smart & Agência Digital</title>
+  <meta name="description" content="Elmo DG: impressão premium, estratégia digital e IA. Login Google, teste grátis com 1 crédito e planos mensais com alto valor." />
+  <link rel="canonical" href="https://www.seudominio.com/" />
+  <meta property="og:title" content="Elmo DG ∞ — Gráfica Smart & Agência Digital" />
+  <meta property="og:description" content="Impressão premium, estratégia digital e IA para criadores e marcas." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.seudominio.com/" />
+  <meta property="og:image" content="https://www.seudominio.com/og-image.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@900&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #0b0b12; --bg-soft: #111120; --text: #eaeaf3; --muted: #b6b7c9;
+      --primary: #7c5cff; --accent: #20e3b2; --card: #16162a; --border: rgba(255,255,255,0.12);
+      --radius: 16px; --radius-sm: 12px; --shadow: 0 12px 30px rgba(0,0,0,0.35);
+    }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family:'Inter',system-ui; color:var(--text); background: radial-gradient(1200px 800px at 10% 10%, #0f0f1d 0%, var(--bg) 60%); }
+    a { color: inherit; text-decoration: none; }
+    :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+    /* Header */
+    .header { position: sticky; top:0; z-index:1000; backdrop-filter: blur(10px);
+      background: linear-gradient(180deg, rgba(17,17,32,0.9), rgba(17,17,32,0.6)); border-bottom: 1px solid var(--border); }
+    .nav { max-width:1200px; margin:0 auto; padding:16px 24px; display:grid; grid-template-columns: 1fr auto; align-items:center; gap:16px; }
+    .brand { display:flex; align-items:center; gap:12px; }
+    .logo { width:36px; height:36px; border-radius:50%; background: conic-gradient(from 180deg, var(--primary), var(--accent), var(--primary)); }
+    .menu { display:flex; gap:16px; align-items:center; }
+    .cta { padding:10px 16px; border-radius:999px; background: linear-gradient(180deg, var(--primary), #5a3dff); color:#fff; font-weight:700; border:1px solid var(--border); box-shadow: var(--shadow); }
+
+    /* Hero */
+    .hero { max-width:1200px; margin:0 auto; padding:72px 24px; display:grid; grid-template-columns: 1.1fr 0.9fr; gap:36px; align-items:center; }
+    h1 { font-family:'Orbitron', sans-serif; font-size: clamp(2rem, 3.2vw + 1rem, 3.6rem); color: var(--primary); letter-spacing:0.6px; }
+    p.sub { color: var(--muted); font-size: clamp(1rem, 0.6vw + 0.9rem, 1.125rem); }
+    .hero-card { background: var(--card); border:1px solid var(--border); border-radius: var(--radius); padding:24px; box-shadow: var(--shadow); }
+    .options { display:grid; grid-template-columns: 1fr 1fr; gap:18px; margin-top:18px; }
+    .option { background: #121224; border:1px solid var(--border); border-radius: var(--radius-sm); padding:18px; }
+    .option h3 { margin:0 0 8px; color: var(--accent); }
+    .option p { margin:0; color: var(--muted); }
+    .actions { display:flex; gap:12px; margin-top:18px; flex-wrap:wrap; }
+
+    /* Services */
+    section { padding:72px 24px; }
+    .container { max-width:1200px; margin:0 auto; }
+    .grid-3 { display:grid; grid-template-columns: repeat(3,1fr); gap:18px; }
+    .card { background: var(--card); border:1px solid var(--border); border-radius: var(--radius); padding:24px; box-shadow: var(--shadow); }
+    .card h3 { margin-top:0; }
+
+    /* Pricing */
+    .pricing { display:grid; grid-template-columns: 1fr 1fr; gap:18px; }
+    .price { background: #121224; border:1px solid var(--border); border-radius: var(--radius); padding:24px; }
+    .price h3 { margin-top:0; }
+    .price ul { list-style:none; padding:0; margin:16px 0; }
+    .price li { margin:8px 0; color: var(--muted); }
+    .buy { margin-top:16px; display:flex; gap:12px; align-items:center; }
+
+    /* Nordy output */
+    .ia-box { background:#121224; border:1px solid var(--border); border-radius: var(--radius); padding:24px; }
+    .ia-output { margin-top:12px; padding:12px; background:#0f0f1d; border-radius:12px; min-height:72px; color:#cfd0e6; }
+
+    /* Auth box */
+    .auth { background:#121224; border:1px solid var(--border); border-radius: var(--radius); padding:24px; }
+    .auth small { color: var(--muted); }
+
+    /* Footer */
+    footer { border-top:1px solid var(--border); background: linear-gradient(180deg, var(--bg-soft), #0f0f1d); }
+    .footer-grid { display:grid; grid-template-columns: 2fr 1fr 1fr; gap:18px; }
+
+    @media (max-width:1024px) {
+      .hero { grid-template-columns: 1fr; }
+      .options { grid-template-columns: 1fr; }
+      .grid-3 { grid-template-columns: 1fr 1fr; }
+      .pricing { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width:720px) {
+      .grid-3 { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <nav class="nav" aria-label="principal">
+      <div class="brand"><div class="logo" aria-hidden="true"></div><strong>Elmo DG ∞</strong></div>
+      <div class="menu">
+        <a href="#servicos">Serviços</a>
+        <a href="#ia">IA</a>
+        <a href="#planos">Planos</a>
+        <a href="#contato">Contato</a>
+        <button class="cta" id="ctaStart">Comece agora</button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div>
+      <h1 id="hero-title">Transforme suas ideias em impacto visual e digital</h1>
+      <p class="sub">Elmo DG conecta impressão premium, estratégia de marketing e IA para criadores e marcas que querem crescer com eficiência.</p>
+      <div class="hero-card">
+        <div class="options">
+          <div class="option">
+            <h3>Gráfica Smart</h3>
+            <p>Materiais personalizados, acabamento premium e design que valoriza sua marca.</p>
+          </div>
+          <div class="option">
+            <h3>Agência Digital</h3>
+            <p>Gestão de redes, campanhas de performance e conteúdo que converte.</p>
+          </div>
+        </div>
+        <div class="actions">
+          <a class="cta" href="#servicos">Ver serviços</a>
+          <a class="cta" href="#planos">Planos e assinatura</a>
+        </div>
+      </div>
+    </div>
+    <div class="auth">
+      <h3>Login com Google</h3>
+      <p class="sub">Acesse seu painel para testar IA, gerenciar pedidos e sua assinatura.</p>
+      <button class="cta" id="loginGoogle">Entrar com Google</button>
+      <button class="cta" id="logout" style="display:none;background:linear-gradient(180deg,#2f3245,#24263a)">Sair</button>
+      <small id="userInfo"></small>
+    </div>
+  </section>
+
+  <!-- Serviços -->
+  <section id="servicos" aria-labelledby="servicos-title">
+    <div class="container">
+      <h2 id="servicos-title">Serviços Elmo DG</h2>
+      <div class="grid-3">
+        <div class="card">
+          <h3>Impressão premium</h3>
+          <p class="sub">Cartões, flyers, catálogos e materiais com acabamento profissional.</p>
+        </div>
+        <div class="card">
+          <h3>Social & Conteúdo</h3>
+          <p class="sub">Calendário editorial, criação de posts, vídeos curtos e microcampanhas.</p>
+        </div>
+        <div class="card">
+          <h3>Performance e SEO</h3>
+          <p class="sub">Campanhas eficientes, otimização e relatórios claros de resultado.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- IA: Nordy -->
+  <section id="ia" aria-labelledby="ia-title">
+    <div class="container">
+      <h2 id="ia-title">IA criativa com Nordy.ai</h2>
+      <div class="ia-box">
+        <p class="sub">Você tem 1 crédito de teste por conta para gerar conteúdo visual ou ideias. Assinantes têm créditos mensais conforme o plano.</p>
+        <div style="display:flex; gap:12px; flex-wrap:wrap;">
+          <button class="cta" id="generateIdea">Gerar ideia (texto)</button>
+          <button class="cta" id="generateImage">Gerar imagem (IA)</button>
+        </div>
+        <div class="ia-output" id="iaOutput">Faça login com Google para usar seu crédito de teste.</div>
+        <small class="sub" id="creditInfo"></small>
+      </div>
+    </div>
+  </section>
+
+  <!-- Planos -->
+  <section id="planos" aria-labelledby="planos-title">
+    <div class="container">
+      <h2 id="planos-title">Assinaturas mensais</h2>
+      <div class="pricing">
+        <div class="price" id="plan-economico">
+          <h3>Plano Essencial — muito econômico</h3>
+          <ul>
+            <li>IA: 30 créditos/mês (texto/imagem)</li>
+            <li>Suporte por e-mail</li>
+            <li>Relatórios mensais simples</li>
+          </ul>
+          <div class="buy">
+            <a class="cta" id="buyEssential" href="https://pay.seu-gateway.com/link-assinatura-essencial" target="_blank" rel="noopener">Assinar Essencial</a>
+            <small class="sub">R$ 29/mês</small>
+          </div>
+        </div>
+        <div class="price" id="plan-completo">
+          <h3>Plano Máximo — muito atraente e completo</h3>
+          <ul>
+            <li>IA: 200 créditos/mês + prioridade</li>
+            <li>Consultoria mensal rápida</li>
+            <li>Relatórios avançados e otimizações</li>
+            <li>Materiais da Gráfica com bônus trimestral</li>
+          </ul>
+          <div class="buy">
+            <a class="cta" id="buyMax" href="https://pay.seu-gateway.com/link-assinatura-max" target="_blank" rel="noopener">Assinar Máximo</a>
+            <small class="sub">R$ 149/mês</small>
+          </div>
+        </div>
+      </div>
+      <p class="sub" style="margin-top:12px">Os links acima são de “payment links” (assinatura) do seu gateway. Você controla cupons e testes sem custo no painel do gateway.</p>
+    </div>
+  </section>
+
+  <!-- Contato -->
+  <section id="contato" aria-labelledby="contato-title">
+    <div class="container">
+      <h2 id="contato-title">Vamos criar algo extraordinário?</h2>
+      <form id="contactForm" style="display:grid; gap:12px; max-width:680px;">
+        <label>Nome <input id="nome" required style="width:100%; padding:12px; border-radius:12px; border:1px solid var(--border); background:#121224; color:var(--text)"></label>
+        <label>Email <input id="email" type="email" required style="width:100%; padding:12px; border-radius:12px; border:1px solid var(--border); background:#121224; color:var(--text)"></label>
+        <label>Mensagem <textarea id="mensagem" rows="5" style="width:100%; padding:12px; border-radius:12px; border:1px solid var(--border); background:#121224; color:var(--text)"></textarea></label>
+        <button class="cta" type="submit">Enviar</button>
+        <small class="sub" id="formStatus"></small>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <section class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="brand"><div class="logo" aria-hidden="true"></div><strong>Elmo DG ∞</strong></div>
+          <p class="sub">Estúdio para criadores e marcas: design premium, estratégia e IA com performance de elite.</p>
+        </div>
+        <div>
+          <h3>Redes</h3>
+          <p class="sub">Instagram • TikTok • YouTube • LinkedIn</p>
+        </div>
+        <div>
+          <h3>Contato</h3>
+          <p class="sub">Rio de Janeiro — BR</p>
+          <p class="sub">contato@seudominio.com</p>
+        </div>
+      </div>
+      <p class="sub" style="margin-top:12px">© 2025 Elmo DG. Todos os direitos reservados.</p>
+    </section>
+  </footer>
+
+  <!-- Firebase SDKs (modular) -->
+  <script type="module">
+    // Import dos SDKs via CDN
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
+    import { getAuth, GoogleAuthProvider, signInWithPopup, signOut, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
+    import { getFirestore, doc, getDoc, setDoc, updateDoc } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
+
+    // TODO: Substitua pelos dados do seu projeto Firebase
+    const firebaseConfig = {
+      apiKey: "YOUR_API_KEY",
+      authDomain: "YOUR_PROJECT.firebaseapp.com",
+      projectId: "YOUR_PROJECT_ID",
+      storageBucket: "YOUR_PROJECT.appspot.com",
+      messagingSenderId: "SENDER_ID",
+      appId: "APP_ID"
+    };
+
+    // Inicialização
+    const app = initializeApp(firebaseConfig);
+    const auth = getAuth(app);
+    const db = getFirestore(app);
+    const provider = new GoogleAuthProvider();
+
+    const loginBtn = document.getElementById('loginGoogle');
+    const logoutBtn = document.getElementById('logout');
+    const userInfo = document.getElementById('userInfo');
+    const iaOutput = document.getElementById('iaOutput');
+    const creditInfo = document.getElementById('creditInfo');
+
+    // Estado de autenticação
+    onAuthStateChanged(auth, async (user) => {
+      if (user) {
+        loginBtn.style.display = 'none';
+        logoutBtn.style.display = 'inline-block';
+        userInfo.textContent = `Logado: ${user.displayName} • ${user.email}`;
+
+        // Cria doc de usuário com crédito de teste (1) se não existir
+        const userDocRef = doc(db, "users", user.uid);
+        const snap = await getDoc(userDocRef);
+        if (!snap.exists()) {
+          await setDoc(userDocRef, { plan: "trial", trialCredits: 1, createdAt: Date.now() });
+        }
+        const current = (await getDoc(userDocRef)).data();
+        creditInfo.textContent = `Créditos de teste disponíveis: ${current.trialCredits}`;
+      } else {
+        loginBtn.style.display = 'inline-block';
+        logoutBtn.style.display = 'none';
+        userInfo.textContent = '';
+        creditInfo.textContent = '';
+      }
+    });
+
+    // Login/Sair
+    loginBtn.addEventListener('click', async () => {
+      try { await signInWithPopup(auth, provider); } catch (e) { iaOutput.textContent = 'Erro no login.'; }
+    });
+    logoutBtn.addEventListener('click', async () => { await signOut(auth); iaOutput.textContent = 'Fez logout. Entre para usar IA.'; });
+
+    // Consumo do crédito de teste e chamada ao backend Nordy
+    async function useTrialAndCall(endpoint) {
+      const user = auth.currentUser;
+      if (!user) { iaOutput.textContent = 'Faça login com Google para usar seu crédito.'; return; }
+
+      const userDocRef = doc(db, "users", user.uid);
+      const snap = await getDoc(userDocRef);
+      const data = snap.data();
+      const hasTrial = (data?.trialCredits ?? 0) > 0;
+
+      // Se o usuário tiver plano ativo, você pode pular a checagem de trial e debitar do saldo do plano
+      if (!hasTrial && data?.plan === "trial") { iaOutput.textContent = 'Seu crédito de teste foi usado. Assine um plano para continuar.'; return; }
+
+      // Chama função serverless para Nordy (seguro: não expõe chave)
+      iaOutput.textContent = 'Gerando…';
+      const res = await fetch(endpoint, { method: "POST" });
+      const json = await res.json();
+
+      // Debita 1 crédito de trial se estava em trial
+      if (data?.plan === "trial" && hasTrial) {
+        await updateDoc(userDocRef, { trialCredits: data.trialCredits - 1 });
+        const after = (await getDoc(userDocRef)).data();
+        creditInfo.textContent = `Créditos de teste disponíveis: ${after.trialCredits}`;
+      }
+
+      iaOutput.textContent = json.output ?? 'Sem retorno da IA.';
+    }
+
+    // Botões IA
+    document.getElementById('generateIdea').addEventListener('click', () => useTrialAndCall('/api/nordy-idea'));
+    document.getElementById('generateImage').addEventListener('click', () => useTrialAndCall('/api/nordy-image'));
+
+    // Formulário de contato (mock)
+    const form = document.getElementById('contactForm');
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const emailValid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(document.getElementById('email').value);
+      if (!emailValid) { document.getElementById('formStatus').textContent = 'Email inválido.'; return; }
+      document.getElementById('formStatus').textContent = 'Mensagem enviada! Responderemos em até 24h.';
+      form.reset();
+    });
+  </script>
+
+  <!-- Observação: as rotas /api/nordy-idea e /api/nordy-image são funções serverless -->
+</body>
+</html>
